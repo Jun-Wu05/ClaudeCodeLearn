@@ -1,0 +1,20 @@
+[
+  {
+    "product_id": "P100",
+    "name": "Starter Keyboard",
+    "category": "hardware",
+    "inventory": 42
+  },
+  {
+    "product_id": "P200",
+    "name": "Pro Monitor",
+    "category": "hardware",
+    "inventory": 8
+  },
+  {
+    "product_id": "P300",
+    "name": "Support Plan",
+    "category": "service",
+    "inventory": 999
+  }
+]

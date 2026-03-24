@@ -1,0 +1,23 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Lin Chen",
+    "email": "lin.chen@example.com",
+    "tier": "gold",
+    "region": "Shanghai"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Ming Zhao",
+    "email": "ming.zhao@example.com",
+    "tier": "standard",
+    "region": "Beijing"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Yuki Sun",
+    "email": "yuki.sun@example.com",
+    "tier": "gold",
+    "region": "Hangzhou"
+  }
+]

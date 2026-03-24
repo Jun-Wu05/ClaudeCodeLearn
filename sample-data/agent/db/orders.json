@@ -1,0 +1,26 @@
+[
+  {
+    "order_id": "O1001",
+    "customer_id": "C001",
+    "product_id": "P100",
+    "status": "shipped",
+    "amount": 699,
+    "created_at": "2026-03-10"
+  },
+  {
+    "order_id": "O1002",
+    "customer_id": "C002",
+    "product_id": "P200",
+    "status": "processing",
+    "amount": 1299,
+    "created_at": "2026-03-19"
+  },
+  {
+    "order_id": "O1003",
+    "customer_id": "C003",
+    "product_id": "P300",
+    "status": "refunded",
+    "amount": 399,
+    "created_at": "2026-03-05"
+  }
+]
